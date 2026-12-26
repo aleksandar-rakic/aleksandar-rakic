@@ -1,8 +1,8 @@
-<img src="assets/banner.png" alt="Platform engineering on AWS and EKS: EKS upgrades, private clusters, cloud security" width="100%">
+<img src="assets/banner.png" alt="Platform engineering on AWS and Kubernetes: EKS upgrades, private clusters, cloud security" width="100%">
 
 [LinkedIn](https://www.linkedin.com/in/rakic-aleksandar) · [Kaggle](https://www.kaggle.com/aleksandarraki) · [ORCID](https://orcid.org/0009-0002-6324-8532)
 
-I'm a platform engineer in Belgrade, working on AWS and Amazon EKS. Most of the work in an EKS upgrade comes before you click anything, so I look for what will stop it: an add-on with no release for the new version, a disruption budget that never lets a node drain, subnets with no free IPs.
+I'm a platform engineer in Belgrade. I build and run Kubernetes platforms, mostly on AWS and Amazon EKS, with some work on Azure. In an upgrade I look first for what will stop it: an add-on with no release for the new version, a disruption budget that never lets a node drain, subnets with no free IPs.
 
 I also do the security work on these platforms, such as fixing Security Hub findings in Terraform and mapping SSO groups to Kubernetes RBAC. Before moving to platform work I was a backend engineer for about eleven years, including payment and banking systems.
 
@@ -43,11 +43,11 @@ I hold an MSc in Information Technologies and Cybersecurity from the University 
 
 | Area | Tools |
 |:--|:--|
-| Cloud and Kubernetes | AWS, Amazon EKS, Helm, Karpenter, Cilium |
+| Cloud and Kubernetes | AWS, Azure, Kubernetes, Amazon EKS, Helm, Karpenter, Cilium |
 | Infrastructure as code | Terraform, CDKTF (TypeScript) |
 | Delivery | Argo CD, Flux, GitHub Actions, Actions Runner Controller |
 | Security | Security Hub, GuardDuty, service control policies, IAM, Kubernetes RBAC |
 | Observability | Prometheus, Grafana, Mimir, Loki, Tempo |
 | Languages | Python, TypeScript, Bash, PHP |
 
-If you keep postponing an EKS upgrade or a list of Security Hub findings, [write to me on LinkedIn](https://www.linkedin.com/in/rakic-aleksandar).
+If you need help with a Kubernetes platform, an EKS upgrade or a list of Security Hub findings, [write to me on LinkedIn](https://www.linkedin.com/in/rakic-aleksandar).
