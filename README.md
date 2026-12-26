@@ -2,9 +2,11 @@
 
 [LinkedIn](https://www.linkedin.com/in/rakic-aleksandar) · [Kaggle](https://www.kaggle.com/aleksandarraki) · [ORCID](https://orcid.org/0009-0002-6324-8532)
 
-I'm a platform engineer in Belgrade. I build and run Kubernetes platforms, mostly on AWS and Amazon EKS, with some work on Azure. In an upgrade I look first for what will stop it: an add-on with no release for the new version, a disruption budget that never lets a node drain, subnets with no free IPs.
+I'm a platform engineer in Belgrade. I build and run Kubernetes platforms in the cloud, with the infrastructure code, delivery pipelines and security around them. My main cloud is AWS. On Azure I have done cost review and smaller changes to the infrastructure code for AKS.
 
-I also do the security work on these platforms, such as fixing Security Hub findings in Terraform and mapping SSO groups to Kubernetes RBAC. Before moving to platform work I was a backend engineer for about eleven years, including payment and banking systems.
+The order of the steps matters in this work: some things have to be ready before an upgrade starts, or before a cluster's API goes private.
+
+Security is part of the same job for me. I have fixed Security Hub findings in Terraform and mapped SSO groups to Kubernetes RBAC, with no standing access to production. Before platform work I was a backend engineer for about eleven years, including payment and banking systems, so I can follow a problem from the infrastructure into the application code.
 
 I hold an MSc in Information Technologies and Cybersecurity from the University of Belgrade and am a doctoral student there, researching machine learning for network attack detection.
 
@@ -47,7 +49,7 @@ I hold an MSc in Information Technologies and Cybersecurity from the University 
 | Infrastructure as code | Terraform, CDKTF (TypeScript) |
 | Delivery | Argo CD, Flux, GitHub Actions, Actions Runner Controller |
 | Security | Security Hub, GuardDuty, service control policies, IAM, Kubernetes RBAC |
-| Observability | Prometheus, Grafana, Mimir, Loki, Tempo |
+| Observability | Prometheus, Grafana, Alloy, Mimir, Loki, Tempo |
 | Languages | Python, TypeScript, Bash, PHP |
 
-If you need help with a Kubernetes platform, an EKS upgrade or a list of Security Hub findings, [write to me on LinkedIn](https://www.linkedin.com/in/rakic-aleksandar).
+If you need help with a Kubernetes platform, an upgrade you keep postponing or a list of security findings, [write to me on LinkedIn](https://www.linkedin.com/in/rakic-aleksandar).
